@@ -1,0 +1,9 @@
+D:\EmployeeMNM\EmployeeMNM\obj\Debug\EmployeeMNM.csproj.AssemblyReference.cache
+D:\EmployeeMNM\EmployeeMNM\obj\Debug\EmployeeMNM.Properties.Resources.resources
+D:\EmployeeMNM\EmployeeMNM\obj\Debug\EmployeeMNM.csproj.GenerateResource.cache
+D:\EmployeeMNM\EmployeeMNM\obj\Debug\EmployeeMNM.csproj.CoreCompileInputs.cache
+D:\EmployeeMNM\EmployeeMNM\bin\Debug\EmployeeMNM.exe.config
+D:\EmployeeMNM\EmployeeMNM\bin\Debug\EmployeeMNM.exe
+D:\EmployeeMNM\EmployeeMNM\bin\Debug\EmployeeMNM.pdb
+D:\EmployeeMNM\EmployeeMNM\obj\Debug\EmployeeMNM.exe
+D:\EmployeeMNM\EmployeeMNM\obj\Debug\EmployeeMNM.pdb
